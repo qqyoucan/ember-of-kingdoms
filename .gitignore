@@ -1,0 +1,15 @@
+# Godot
+.godot/
+*.import.bak
+# export / hosting packages (built locally, not source)
+export/
+# backups must never live inside the project (duplicate class_name white-screen)
+backups/
+# audition packs / screenshot piles / temp
+assets/audio/audition/
+docs/screenshots/*.png.import
+tests/probe*.gd
+*.tmp
+.DS_Store
+assets/icons/audition/
+docs/screenshots/*.png
