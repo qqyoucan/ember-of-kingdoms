@@ -4,10 +4,9 @@ HD-2D 中世纪冷兵器战争模拟。Godot 4.8，3D 地形 + 八方向像素�
 世界观定调（2026-12-25 Hao 判图）：绝望大陆、火山灰烬、幽深阴郁——人类王国对兽族，魔戒式气质（原创设计）。
 立项规格见 `docs/SPEC_V1.md`，性能报告见 `docs/PERFORMANCE_P0.md`，截图见 `docs/screenshots/`。
 
-> 仓库说明：本仓库经 GitHub 连接器快照推送，只含 UTF-8 文本源码/配置/文档
-> （连接器不支持二进制）。二进制素材（`assets/atlases/*.png`、`assets/icons/final/*.png`、
-> `assets/audio/battle/*.ogg`、`assets/fonts/*.ttf`，共 39 个约 3.7MB）与截图、试听包、
-> 导出包不在仓库内，保留在本地工程；克隆后需补回这些素材才能运行/跑 `--p0test`。
+> 仓库说明：P0.8.3 的 39 个二进制素材（图集、图标、音效与字体，共 3.7MB）已补入仓库。
+> 干净克隆后用 Godot 4.8 导入即可运行；可在仓库根目录执行 `sha256sum -c assets/ASSETS_SHA256.txt` 核对素材。
+> 截图、试听包及导出包仍保留在本地工程，不影响运行。
 > 素材授权：图标 game-icons.net CC BY 3.0（Lorc、Delapouite、HeavenlyDog）；
 > 音效全部 Freesound CC0 真实录音，逐条来源见 `assets/audio/battle/LICENSE_SOURCES.md`；
 > 字体 Noto Sans CJK SC 子集（OFL，见 `assets/fonts/NOTICE.txt`）。
